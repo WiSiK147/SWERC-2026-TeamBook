@@ -174,3 +174,24 @@ $\lim_{k\rightarrow\infty}\mathbf{P}^k = \mathbf{1}\pi$.
 A Markov chain is an A-chain if the states can be partitioned into two sets $\mathbf{A}$ and $\mathbf{G}$, such that all states in $\mathbf{A}$ are absorbing ($p_{ii}=1$), and all states in $\mathbf{G}$ leads to an absorbing state in $\mathbf{A}$.
 The probability for absorption in state $i\in\mathbf{A}$, when the initial state is $j$, is $a_{ij} = p_{ij}+\sum_{k\in\mathbf{G}} a_{ik}p_{kj}$.
 The expected time until absorption, when the initial state is $i$, is $t_i = 1+\sum_{k\in\mathbf{G}}p_{ki}t_k$.
+
+\subsection{Combinatorics \& Number Theory}
+\begin{itemize}
+	\item \textbf{Burnside's lemma:} $\text{Classes} = \frac{1}{|G|} \sum_{\pi \in G} I(\pi) = \frac{1}{|G|} \sum_{\pi \in G} k^{C(\pi)}$.
+	\item \textbf{Stirling numbers (2nd kind):} $S(n, k) = S(n-1, k-1) + k S(n-1, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^{k-j} \binom{k}{j} j^n$.
+	\item \textbf{Stirling's approximation:} $n! \approx \sqrt{2\pi n}\left(\frac{n}{e}\right)^n$.
+	\item \textbf{Lucas's theorem:} $\binom{n}{k} \equiv \prod_i \binom{n_i}{k_i} \pmod p$, where $n_i, k_i$ are digits in base $p$.
+	\item \textbf{M\"obius inversion:} $g(n) = \sum_{d \mid n} f(d) \iff f(n) = \sum_{d \mid n} g(d)\mu(n/d)$, $\sum_{d \mid n} \mu(d) = [n=1]$.
+	\item \textbf{Gray code:} $G(n) = n \oplus (n \gg 1)$. Inverse: \verb|int n=0; for(; g; g>>=1) n^=g;|
+\end{itemize}
+
+\subsection{Graphs, Geometry \& Calculus}
+\begin{itemize}
+	\item \textbf{BEST theorem (directed Eulerian cycles):} $\operatorname{ec}(G) = \#\text{SpanningTrees}(G) \cdot \prod_{v \in V} (\deg^+(v) - 1)!$.
+	\item \textbf{Erd\H{o}s--Gallai:} graphic sequence $d_1 \ge \dots \ge d_n \iff \sum_{i=1}^k d_i \le k(k-1) + \sum_{i=k+1}^n \min(d_i, k)\ \forall k$.
+	\item \textbf{Kirchhoff's matrix tree:} Laplacian $L = D - A$; any cofactor $\det L_{11}$ equals the number of spanning trees.
+	\item \textbf{Pick's \& Euler's formulas:} $S = I + \frac{B}{2} - 1$; \quad $V - E + F = 1 + C$.
+	\item \textbf{Tree isomorphism hash:} $h(v) = \prod_i (h(u_i) + r_{\text{depth}(v)})$, where $r_d$ are random constants per depth.
+	\item \textbf{Trigonometry:} $\sin(a \pm b) = \sin a \cos b \pm \cos a \sin b$, \quad $\cos(a \pm b) = \cos a \cos b \mp \sin a \sin b$, \quad $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a \tan b}$.
+	\item \textbf{Simpson's rule \& Newton's method:} $\int_a^b f(x)\,dx \approx \frac{b-a}{6}\left(f(a) + 4f\left(\frac{a+b}{2}\right) + f(b)\right)$; \quad $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$.
+\end{itemize}

@@ -268,7 +268,7 @@ def main():
             print_header(print_header_value, outstream)
             return
         print(" * \x1b[1m{}\x1b[0m".format(caption))
-        if language in ["cpp", "cc", "c", "h", "hpp"]:
+        if language in ["cpp-16", "cc", "c", "h", "hpp"]:
             processwithcomments(caption, instream, outstream, 'C++')
         elif language in ["java", "kt"]:
             processwithcomments(caption, instream, outstream, 'Java')

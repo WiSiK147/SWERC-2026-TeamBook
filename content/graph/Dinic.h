@@ -1,20 +1,13 @@
 /**
- * Author: chilli
- * Date: 2019-04-26
- * License: CC0
- * Source: https://cp-algorithms.com/graph/dinic.html
- * Description: Flow algorithm with complexity $O(VE\log U)$ where $U = \max |\text{cap}|$.
- * $O(\min(E^{1/2}, V^{2/3})E)$ if $U = 1$; $O(\sqrt{V}E)$ for bipartite matching.
- * Status: Tested on SPOJ FASTFLOW and SPOJ MATCHING, stress-tested
+ * Author: KACTL + Nikolay Kharovskiy
+ * Description: Dinic max-flow. For lower bounds [l, r] on edge u->v: addEdge(S',v,l),
+ * addEdge(u,T',l), addEdge(u,v,r-l), addEdge(T,S,INF), push flow from S' to T'.
+ * Time: O(V^2 E), O(E \sqrt{V}) on unit networks.
  */
 #pragma once
 
 struct Dinic {
-	struct Edge {
-		int to, rev;
-		ll c, oc;
-		ll flow() { return max(oc - c, 0LL); } // if you need flows
-	};
+	struct Edge { int to, rev; ll c, oc; };
 	vi lvl, ptr, q;
 	vector<vector<Edge>> adj;
 	Dinic(int n) : lvl(n), ptr(n), q(n), adj(n) {}
@@ -36,7 +29,7 @@ struct Dinic {
 	}
 	ll calc(int s, int t) {
 		ll flow = 0; q[0] = s;
-		rep(L,0,31) do { // 'int L=30' maybe faster for random data
+		rep(L, 0, 31) do {
 			lvl = ptr = vi(sz(q));
 			int qi = 0, qe = lvl[s] = 1;
 			while (qi < qe && !lvl[t]) {
@@ -49,5 +42,4 @@ struct Dinic {
 		} while (lvl[t]);
 		return flow;
 	}
-	bool leftOfMinCut(int a) { return lvl[a] != 0; }
 };
