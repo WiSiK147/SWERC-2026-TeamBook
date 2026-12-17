@@ -1,0 +1,1267 @@
+=== GIT STATUS ===
+ M content/contest/.bashrc
+ M content/contest/chapter.tex
+ M content/contest/hash.sh
+?? repo_dump.txt
+
+=== TREE ===
+content
+content/.DS_Store
+content/appendix
+content/appendix/chapter.tex
+content/appendix/techniques.txt
+content/combinatorial
+content/combinatorial/chapter.tex
+content/combinatorial/factorial.tex
+content/combinatorial/IntPerm.h
+content/combinatorial/multinomial.h
+content/contest
+content/contest/.bashrc
+content/contest/.vimrc
+content/contest/chapter.tex
+content/contest/hash.sh
+content/contest/template.cpp
+content/contest/troubleshoot.txt
+content/data-structures
+content/data-structures/chapter.tex
+content/data-structures/FenwickTree.h
+content/data-structures/FenwickTree2d.h
+content/data-structures/HashMap.h
+content/data-structures/LazySegmentTree.h
+content/data-structures/LiChao.h
+content/data-structures/LineContainer.h
+content/data-structures/Matrix.h
+content/data-structures/MoQueries.h
+content/data-structures/OrderStatisticTree.h
+content/data-structures/RMQ.h
+content/data-structures/SegmentTree.h
+content/data-structures/SubMatrix.h
+content/data-structures/Treap.h
+content/data-structures/UnionFind.h
+content/data-structures/UnionFindRollback.h
+content/geometry
+content/geometry/3dHull.h
+content/geometry/Angle.h
+content/geometry/chapter.tex
+content/geometry/CircleIntersection.h
+content/geometry/CircleLine.h
+content/geometry/CirclePolygonIntersection.h
+content/geometry/CircleTangents.h
+content/geometry/circumcircle.h
+content/geometry/circumcircle.pdf
+content/geometry/ClosestPair.h
+content/geometry/ConvexHull.h
+content/geometry/ConvexHull.pdf
+content/geometry/DelaunayTriangulation.h
+content/geometry/FastDelaunay.h
+content/geometry/HalfPlaneIntersection.h
+content/geometry/HullDiameter.h
+content/geometry/InsidePolygon.h
+content/geometry/kdTree.h
+content/geometry/linearTransformation.h
+content/geometry/linearTransformation.pdf
+content/geometry/lineDistance.h
+content/geometry/lineDistance.pdf
+content/geometry/LineHullIntersection.h
+content/geometry/lineIntersection.h
+content/geometry/lineIntersection.pdf
+content/geometry/LineProjectionReflection.h
+content/geometry/ManhattanMST.h
+content/geometry/MinimumEnclosingCircle.h
+content/geometry/OnSegment.h
+content/geometry/Point.h
+content/geometry/Point3D.h
+content/geometry/PointInsideHull.h
+content/geometry/PolygonArea.h
+content/geometry/PolygonCenter.h
+content/geometry/PolygonCut.h
+content/geometry/PolygonCut.pdf
+content/geometry/PolygonUnion.h
+content/geometry/PolyhedronVolume.h
+content/geometry/SegmentDistance.h
+content/geometry/SegmentDistance.pdf
+content/geometry/SegmentIntersection.h
+content/geometry/SegmentIntersection.pdf
+content/geometry/sideOf.h
+content/geometry/sphericalDistance.h
+content/graph
+content/graph/2sat.h
+content/graph/BellmanFord.h
+content/graph/BiconnectedComponents.h
+content/graph/BinaryLifting.h
+content/graph/chapter.tex
+content/graph/CompressTree.h
+content/graph/DFSMatching.h
+content/graph/Dijkstra.h
+content/graph/Dinic.h
+content/graph/DirectedMST.h
+content/graph/EdgeColoring.h
+content/graph/EdmondsKarp.h
+content/graph/EulerWalk.h
+content/graph/FloydWarshall.h
+content/graph/GeneralMatching.h
+content/graph/GlobalMinCut.h
+content/graph/GomoryHu.h
+content/graph/HLD.h
+content/graph/HopcroftKarp.h
+content/graph/LCA.h
+content/graph/LinkCutTree.h
+content/graph/MaximalCliques.h
+content/graph/MaximumClique.h
+content/graph/MaximumIndependentSet.h
+content/graph/MinCostMaxFlow.h
+content/graph/MinCut.h
+content/graph/MinimumVertexCover.h
+content/graph/PushRelabel.h
+content/graph/SCC.h
+content/graph/TopoSort.h
+content/graph/WeightedMatching.h
+content/kactl.tex
+content/math
+content/math/chapter.tex
+content/math/sphericalCoordinates.pdf
+content/number-theory
+content/number-theory/chapter.tex
+content/number-theory/ContinuedFractions.h
+content/number-theory/CRT.h
+content/number-theory/Eratosthenes.h
+content/number-theory/euclid.h
+content/number-theory/Euclid.java
+content/number-theory/Factor.h
+content/number-theory/FastEratosthenes.h
+content/number-theory/FracBinarySearch.h
+content/number-theory/MillerRabin.h
+content/number-theory/ModInverse.h
+content/number-theory/ModLog.h
+content/number-theory/ModMulLL.h
+content/number-theory/ModPow.h
+content/number-theory/ModSqrt.h
+content/number-theory/ModSum.h
+content/number-theory/ModularArithmetic.h
+content/number-theory/phiFunction.h
+content/numerical
+content/numerical/BerlekampMassey.h
+content/numerical/chapter.tex
+content/numerical/Determinant.h
+content/numerical/FastFourierTransform.h
+content/numerical/FastFourierTransformMod.h
+content/numerical/FastSubsetTransform.h
+content/numerical/GoldenSectionSearch.h
+content/numerical/HillClimbing.h
+content/numerical/IntDeterminant.h
+content/numerical/Integrate.h
+content/numerical/IntegrateAdaptive.h
+content/numerical/LinearRecurrence.h
+content/numerical/MatrixInverse-mod.h
+content/numerical/MatrixInverse.h
+content/numerical/NumberTheoreticTransform.h
+content/numerical/PolyInterpolate.h
+content/numerical/Polynomial.h
+content/numerical/PolyRoots.h
+content/numerical/Simplex.h
+content/numerical/SolveLinear.h
+content/numerical/SolveLinear2.h
+content/numerical/SolveLinearBinary.h
+content/numerical/Tridiagonal.h
+content/strings
+content/strings/AhoCorasick.h
+content/strings/chapter.tex
+content/strings/Hashing-codeforces.h
+content/strings/Hashing.h
+content/strings/KMP.h
+content/strings/Manacher.h
+content/strings/MinRotation.h
+content/strings/SuffixArray.h
+content/strings/SuffixTree.h
+content/strings/Zfunc.h
+content/test-session
+content/test-session/chapter.tex
+content/test-session/test-session.tex
+content/tex
+content/tex/.DS_Store
+content/tex/ep_logo.png
+content/tex/kactlpkg.sty
+content/tex/preprocessor.py
+content/various
+content/various/BumpAllocator.h
+content/various/BumpAllocatorSTL.h
+content/various/chapter.tex
+content/various/ConstantIntervals.h
+content/various/DivideAndConquerDP.h
+content/various/FastInput.h
+content/various/FastKnapsack.h
+content/various/FastMod.h
+content/various/IntervalContainer.h
+content/various/IntervalCover.h
+content/various/KnuthDP.h
+content/various/LIS.h
+content/various/SIMD.h
+content/various/SmallPtr.h
+content/various/TernarySearch.h
+content/various/Unrolling.h
+
+=== KACTL.TEX & CHAPTERS ===
+==> content/kactl.tex <==
+\documentclass[9pt, a4paper, notitlepage]{extreport}
+\usepackage{kactlpkg}
+\kactlcontentdir{content}
+
+\university{École Polytechnique}{École Polytechnique}{ep_logo}
+\team{Cache Me If You Can}{Alina Burlakova, Nikolay Kharovskiy, Roman Svetlov}
+\contest{SWERC}{December 20, 2026}
+% % \enablecolors
+
+% \university{KTH}{KTH Royal Institute of Technology}{kth}
+% \team{Omogen Heap}{Simon Lindholm, Johan Sannemo, Mårten Wiman}
+% % \contest{ACM-ICPC World Finals 2017}{May 24, 2017}
+% \contest{\ }{\}
+% % \enablecolors
+
+\begin{document}
+	\maketeampage
+	% Small KACTL header on the first page:
+	% \maketitle{``One Last Time'' Edition}{\today}
+	\begin{multicols*}{3}
+	\thispagestyle{fancy}
+	% Table of contents, without subsections:
+	\setcounter{tocdepth}{0}
+	\tableofcontents
+
+	\kactlchapter{contest}
+	\kactlchapter{math}
+	\kactlchapter{data-structures}
+	\kactlchapter{numerical}
+	\kactlchapter{number-theory}
+	\kactlchapter{combinatorial}
+	\kactlchapter{graph}
+	\kactlchapter{geometry}
+	\kactlchapter{strings}
+	\kactlchapter{various}
+	\end{multicols*}
+
+	\begin{multicols*}{3}
+	\kactlchapter{appendix}
+	\end{multicols*}
+\end{document}
+
+==> content/appendix/chapter.tex <==
+\appendix
+\chapter{Techniques}
+
+\kactlimport[-l raw]{techniques.txt}
+
+==> content/combinatorial/chapter.tex <==
+\chapter{Combinatorial}
+
+\section{Permutations}
+	\subsection{Factorial}
+		\import{factorial.tex}
+		\kactlimport{IntPerm.h}
+
+	\subsection{Cycles}
+		Let $g_S(n)$ be the number of $n$-permutations whose cycle lengths all belong to the set $S$. Then
+		$$\sum_{n=0} ^\infty g_S(n) \frac{x^n}{n!} = \exp\left(\sum_{n\in S} \frac{x^n} {n} \right)$$
+
+	\subsection{Derangements}
+		Permutations of a set such that none of the elements appear in their original position.
+		\[ \mkern-2mu D(n) = (n-1)(D(n-1)+D(n-2)) = n D(n-1)+(-1)^n = \left\lfloor\frac{n!}{e}\right\rceil \]
+
+	\subsection{Burnside's lemma}
+		Given a group $G$ of symmetries and a set $X$, the number of elements of $X$ \emph{up to symmetry} equals
+		 \[ {\frac {1}{|G|}}\sum _{{g\in G}}|X^{g}|, \]
+		 where $X^{g}$ are the elements fixed by $g$ ($g.x = x$).
+
+		 If $f(n)$ counts ``configurations'' (of some sort) of length $n$, we can ignore rotational symmetry using $G = \mathbb Z_n$ to get
+		 \[ g(n) = \frac 1 n \sum_{k=0}^{n-1}{f(\text{gcd}(n, k))} = \frac 1 n \sum_{k|n}{f(k)\phi(n/k)}. \]
+
+\section{Partitions and subsets}
+	\subsection{Partition function}
+		Number of ways of writing $n$ as a sum of positive integers, disregarding the order of the summands.
+		\[ p(0) = 1,\ p(n) = \sum_{k \in \mathbb Z \setminus \{0\}}{(-1)^{k+1} p(n - k(3k-1) / 2)} \]
+		\[ p(n) \sim 0.145 / n \cdot \exp(2.56 \sqrt{n}) \]
+
+		\begin{center}
+		\begin{tabular}{c|c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c@{\ }c}
+			$n$    & 0 & 1 & 2 & 3 & 4 & 5 & 6  & 7  & 8  & 9  & 20  & 50  & 100 \\ \hline
+			$p(n)$ & 1 & 1 & 2 & 3 & 5 & 7 & 11 & 15 & 22 & 30 & 627 & $\mathtt{\sim}$2e5 & $\mathtt{\sim}$2e8 \\
+		\end{tabular}
+		\end{center}
+
+	\subsection{Lucas' Theorem}
+		Let $n,m$ be non-negative integers and $p$ a prime. Write $n=n_kp^k+...+n_1p+n_0$ and $m=m_kp^k+...+m_1p+m_0$. Then $\binom{n}{m} \equiv \prod_{i=0}^k\binom{n_i}{m_i} \pmod{p}$.
+
+	\subsection{Binomials}
+		\kactlimport{multinomial.h}
+
+\section{General purpose numbers}
+	\subsection{Bernoulli numbers}
+		EGF of Bernoulli numbers is $B(t)=\frac{t}{e^t-1}$ (FFT-able).
+		$B[0,\ldots] = [1, -\frac{1}{2}, \frac{1}{6}, 0, -\frac{1}{30}, 0, \frac{1}{42}, \ldots]$
+
+		Sums of powers:
+		\small
+		\[ \sum_{i=1}^n n^m = \frac{1}{m+1} \sum_{k=0}^m \binom{m+1}{k} B_k \cdot (n+1)^{m+1-k} \]
+		\normalsize
+
+		Euler-Maclaurin formula for infinite sums:
+		\small
+		\[ \sum_{i=m}^{\infty} f(i) = \int_m^\infty f(x) dx - \sum_{k=1}^\infty \frac{B_k}{k!}f^{(k-1)}(m) \]
+		\[ \approx \int_{m}^\infty f(x)dx + \frac{f(m)}{2} - \frac{f'(m)}{12} + \frac{f'''(m)}{720} + O(f^{(5)}(m)) \]
+		\normalsize
+
+	\subsection{Stirling numbers of the first kind}
+		Number of permutations on $n$ items with $k$ cycles.
+		\begin{align*}
+			&c(n,k) = c(n-1,k-1) + (n-1) c(n-1,k),\ c(0,0) = 1 \\
+			&\textstyle \sum_{k=0}^n c(n,k)x^k = x(x+1) \dots (x+n-1)
+		\end{align*}
+		$c(8,k) = 8, 0, 5040, 13068, 13132, 6769, 1960, 322, 28, 1$ \\
+		$c(n,2) = 0, 0, 1, 3, 11, 50, 274, 1764, 13068, 109584, \dots$
+
+	\subsection{Eulerian numbers}
+		Number of permutations $\pi \in S_n$ in which exactly $k$ elements are greater than the previous element. $k$ $j$:s s.t. $\pi(j)>\pi(j+1)$, $k+1$ $j$:s s.t. $\pi(j)\geq j$, $k$ $j$:s s.t. $\pi(j)>j$.
+		$$E(n,k) = (n-k)E(n-1,k-1) + (k+1)E(n-1,k)$$
+		$$E(n,0) = E(n,n-1) = 1$$
+		$$E(n,k) = \sum_{j=0}^k(-1)^j\binom{n+1}{j}(k+1-j)^n$$
+
+	\subsection{Stirling numbers of the second kind}
+		Partitions of $n$ distinct elements into exactly $k$ groups.
+		$$S(n,k) = S(n-1,k-1) + k S(n-1,k)$$
+		$$S(n,1) = S(n,n) = 1$$
+		$$S(n,k) = \frac{1}{k!}\sum_{j=0}^k (-1)^{k-j}\binom{k}{j}j^n$$
+
+	\subsection{Bell numbers}
+		Total number of partitions of $n$ distinct elements. $B(n) =$
+		$1, 1, 2, 5, 15, 52, 203, 877, 4140, 21147, \dots$. For $p$ prime,
+		\[ B(p^m+n)\equiv mB(n)+B(n+1) \pmod{p} \]
+
+	\subsection{Labeled unrooted trees}
+		\# on $n$ vertices: $n^{n-2}$ \\
+		\# on $k$ existing trees of size $n_i$: $n_1n_2\cdots n_k n^{k-2}$ \\
+		\# with degrees $d_i$: $(n-2)! / ((d_1-1)! \cdots (d_n-1)!)$
+
+	\subsection{Catalan numbers}
+		\[ C_n=\frac{1}{n+1}\binom{2n}{n}= \binom{2n}{n}-\binom{2n}{n+1} = \frac{(2n)!}{(n+1)!n!} \]
+		\[ C_0=1,\ C_{n+1} = \frac{2(2n+1)}{n+2}C_n,\ C_{n+1}=\sum C_iC_{n-i} \]
+		${C_n = 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786, \dots}$
+		\begin{itemize}[noitemsep]
+			\item sub-diagonal monotone paths in an $n\times n$ grid.
+			\item strings with $n$ pairs of parenthesis, correctly nested.
+			\item binary trees with with $n+1$ leaves (0 or 2 children).
+			\item ordered trees with $n+1$ vertices.
+			\item ways a convex polygon with $n+2$ sides can be cut into triangles by connecting vertices with straight lines.
+			\item permutations of $[n]$ with no 3-term increasing subseq.
+		\end{itemize}
+
+==> content/contest/chapter.tex <==
+\chapter{Contest}
+
+\kactlimport[-l rawcpp]{template.cpp}
+\kactlimport[-l sh]{.bashrc}
+% \kactlimport[-l raw]{.vimrc}
+\kactlimport[-l raw]{hash.sh}
+\kactlimport[-l raw]{troubleshoot.txt}
+
+==> content/data-structures/chapter.tex <==
+\chapter{Data structures}
+
+\kactlimport{OrderStatisticTree.h}
+\kactlimport{HashMap.h}
+\kactlimport{SegmentTree.h}
+\kactlimport{LazySegmentTree.h}
+% \kactlimport{UnionFind.h}
+\kactlimport{UnionFindRollback.h}
+\kactlimport{SubMatrix.h}
+\kactlimport{Matrix.h}
+\kactlimport{LineContainer.h}
+\kactlimport{Treap.h}
+\kactlimport{FenwickTree.h}
+\kactlimport{FenwickTree2d.h}
+\kactlimport{RMQ.h}
+\kactlimport{MoQueries.h}
+\kactlimport{LiChao.h}
+
+==> content/geometry/chapter.tex <==
+\chapter{Geometry}
+
+\section{Geometric primitives}
+	\kactlimport{Point.h}
+	\kactlimport{lineDistance.h}
+	\kactlimport{SegmentDistance.h}
+	\kactlimport{SegmentIntersection.h}
+	\kactlimport{lineIntersection.h}
+	\kactlimport{sideOf.h}
+	\kactlimport{OnSegment.h}
+	\kactlimport{linearTransformation.h}
+	% \kactlimport{LineProjectionReflection.h}
+	\kactlimport{Angle.h}
+
+\section{Circles}
+	\kactlimport{CircleIntersection.h}
+	\kactlimport{CircleTangents.h}
+	% \kactlimport{CircleLine.h}
+	\kactlimport{CirclePolygonIntersection.h}
+	\kactlimport{circumcircle.h}
+	\kactlimport{MinimumEnclosingCircle.h}
+
+\section{Polygons}
+	\kactlimport{InsidePolygon.h}
+	\kactlimport{PolygonArea.h}
+	\kactlimport{PolygonCenter.h}
+	\kactlimport{PolygonCut.h}
+	% \kactlimport{PolygonUnion.h}
+	\kactlimport{ConvexHull.h}
+	\kactlimport{HullDiameter.h}
+	\kactlimport{PointInsideHull.h}
+	\kactlimport{LineHullIntersection.h}
+	\kactlimport{HalfPlaneIntersection.h}
+
+\section{Misc. Point Set Problems}
+	\kactlimport{ClosestPair.h}
+	% \kactlimport{ManhattanMST.h}
+	\kactlimport{kdTree.h}
+	% \kactlimport{DelaunayTriangulation.h}
+	\kactlimport{FastDelaunay.h}
+
+\section{3D}
+	\kactlimport{PolyhedronVolume.h}
+	\kactlimport{Point3D.h}
+	\kactlimport{3dHull.h}
+	\kactlimport{sphericalDistance.h}
+
+==> content/graph/chapter.tex <==
+\chapter{Graph}
+
+\section{Fundamentals}
+	\kactlimport{BellmanFord.h}
+	\kactlimport{FloydWarshall.h}
+	\kactlimport{TopoSort.h}
+	\kactlimport{Dijkstra.h}
+
+\section{Network flow}
+	\kactlimport{PushRelabel.h}
+	\kactlimport{MinCostMaxFlow.h}
+	\kactlimport{EdmondsKarp.h}
+	\kactlimport{Dinic.h}
+	\kactlimport{MinCut.h}
+	\kactlimport{GlobalMinCut.h}
+	\kactlimport{GomoryHu.h}
+
+\section{Matching}
+	\kactlimport{HopcroftKarp.h}
+	\kactlimport{DFSMatching.h}
+	\kactlimport{MinimumVertexCover.h}
+	\kactlimport{WeightedMatching.h}
+	\kactlimport{GeneralMatching.h}
+
+\section{DFS algorithms}
+	\kactlimport{SCC.h}
+	\kactlimport{BiconnectedComponents.h}
+	\kactlimport{2sat.h}
+	\kactlimport{EulerWalk.h}
+
+\section{Coloring}
+	\kactlimport{EdgeColoring.h}
+
+\section{Heuristics}
+	\kactlimport{MaximalCliques.h}
+	\kactlimport{MaximumClique.h}
+	\kactlimport{MaximumIndependentSet.h}
+
+\section{Trees}
+	\kactlimport{BinaryLifting.h}
+	\kactlimport{LCA.h}
+	\kactlimport{CompressTree.h}
+	\kactlimport{HLD.h}
+	\kactlimport{LinkCutTree.h}
+	\kactlimport{DirectedMST.h}
+
+\section{Math}
+	\subsection{Number of Spanning Trees}
+		% I.e. matrix-tree theorem.
+		% Source: https://en.wikipedia.org/wiki/Kirchhoff%27s_theorem
+		% Test: stress-tests/graph/matrix-tree.cpp
+		Create an $N\times N$ matrix \texttt{mat}, and for each edge $a \rightarrow b \in G$, do
+		\texttt{mat[a][b]--, mat[b][b]++} (and \texttt{mat[b][a]--, mat[a][a]++} if $G$ is undirected).
+		Remove the $i$th row and column and take the determinant; this yields the number of directed spanning trees rooted at $i$
+		(if $G$ is undirected, remove any row/column).
+
+	\subsection{Erdős–Gallai theorem}
+		% Source: https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Gallai_theorem
+		% Test: stress-tests/graph/erdos-gallai.cpp
+		A simple graph with node degrees $d_1 \ge \dots \ge d_n$ exists iff $d_1 + \dots + d_n$ is even and for every $k = 1\dots n$,
+		\[ \sum _{i=1}^{k}d_{i}\leq k(k-1)+\sum _{i=k+1}^{n}\min(d_{i},k). \]
+
+==> content/math/chapter.tex <==
+% Written by Anders Sjoqvist and Ulf Lundstrom, 2009
+% The main sources are: tinyKACTL, Beta and Wikipedia
+
+\chapter{Mathematics}
+
+\section{Equations}
+\[ax^2+bx+c=0 \Rightarrow x = \frac{-b\pm\sqrt{b^2-4ac}}{2a}\]
+
+The extremum is given by $x = -b/2a$.
+
+\[\begin{aligned}ax+by=e\\cx+dy=f\end{aligned}
+\Rightarrow
+\begin{aligned}x=\dfrac{ed-bf}{ad-bc}\\y=\dfrac{af-ec}{ad-bc}\end{aligned}\]
+
+In general, given an equation $Ax = b$, the solution to a variable $x_i$ is given by
+\[x_i = \frac{\det A_i'}{\det A} \]
+where $A_i'$ is $A$ with the $i$'th column replaced by $b$.
+
+\section{Recurrences}
+If $a_n = c_1 a_{n-1} + \dots + c_k a_{n-k}$, and $r_1, \dots, r_k$ are distinct roots of $x^k - c_1 x^{k-1} - \dots - c_k$, there are $d_1, \dots, d_k$ s.t.
+\[a_n = d_1r_1^n + \dots + d_kr_k^n. \]
+Non-distinct roots $r$ become polynomial factors, e.g. $a_n = (d_1n + d_2)r^n$.
+
+\section{Trigonometry}
+\begin{align*}
+\sin(v+w)&{}=\sin v\cos w+\cos v\sin w\\
+\cos(v+w)&{}=\cos v\cos w-\sin v\sin w\\
+\end{align*}
+\begin{align*}
+\tan(v+w)&{}=\dfrac{\tan v+\tan w}{1-\tan v\tan w}\\
+\sin v+\sin w&{}=2\sin\dfrac{v+w}{2}\cos\dfrac{v-w}{2}\\
+\cos v+\cos w&{}=2\cos\dfrac{v+w}{2}\cos\dfrac{v-w}{2}
+\end{align*}
+\[ (V+W)\tan(v-w)/2{}=(V-W)\tan(v+w)/2 \]
+where $V, W$ are lengths of sides opposite angles $v, w$.
+\begin{align*}
+	a\cos x+b\sin x&=r\cos(x-\phi)\\
+	a\sin x+b\cos x&=r\sin(x+\phi)
+\end{align*}
+where $r=\sqrt{a^2+b^2}, \phi=\operatorname{atan2}(b,a)$.
+
+\section{Geometry}
+
+\subsection{Triangles}
+Side lengths: $a,b,c$\\
+Semiperimeter: $p=\dfrac{a+b+c}{2}$\\
+Area: $A=\sqrt{p(p-a)(p-b)(p-c)}$\\
+Circumradius: $R=\dfrac{abc}{4A}$\\
+Inradius: $r=\dfrac{A}{p}$\\
+Length of median (divides triangle into two equal-area triangles): $m_a=\tfrac{1}{2}\sqrt{2b^2+2c^2-a^2}$\\
+Length of bisector (divides angles in two): $s_a=\sqrt{bc\left[1-\left(\dfrac{a}{b+c}\right)^2\right]}$\\
+Law of sines: $\dfrac{\sin\alpha}{a}=\dfrac{\sin\beta}{b}=\dfrac{\sin\gamma}{c}=\dfrac{1}{2R}$\\
+Law of cosines: $a^2=b^2+c^2-2bc\cos\alpha$\\
+Law of tangents: $\dfrac{a+b}{a-b}=\dfrac{\tan\dfrac{\alpha+\beta}{2}}{\tan\dfrac{\alpha-\beta}{2}}$\\
+
+\subsection{Quadrilaterals}
+With side lengths $a,b,c,d$, diagonals $e, f$, diagonals angle $\theta$, area $A$ and
+magic flux $F=b^2+d^2-a^2-c^2$:
+
+\[ 4A = 2ef \cdot \sin\theta = F\tan\theta = \sqrt{4e^2f^2-F^2} \]
+
+ For cyclic quadrilaterals the sum of opposite angles is $180^\circ$,
+$ef = ac + bd$, and $A = \sqrt{(p-a)(p-b)(p-c)(p-d)}$.
+
+\subsection{Spherical coordinates}
+\begin{center}
+\includegraphics[width=25mm]{content/math/sphericalCoordinates}
+\end{center}
+\[\begin{array}{cc}
+x = r\sin\theta\cos\phi & r = \sqrt{x^2+y^2+z^2}\\
+y = r\sin\theta\sin\phi & \theta = \textrm{acos}(z/\sqrt{x^2+y^2+z^2})\\
+z = r\cos\theta & \phi = \textrm{atan2}(y,x)
+\end{array}\]
+
+\section{Derivatives/Integrals}
+\begin{align*}
+	\dfrac{d}{dx}\arcsin x = \dfrac{1}{\sqrt{1-x^2}} &&& \dfrac{d}{dx}\arccos x = -\dfrac{1}{\sqrt{1-x^2}} \\
+	\dfrac{d}{dx}\tan x = 1+\tan^2 x &&& \dfrac{d}{dx}\arctan x = \dfrac{1}{1+x^2} \\
+	\int\tan ax = -\dfrac{\ln|\cos ax|}{a} &&& \int x\sin ax = \dfrac{\sin ax-ax \cos ax}{a^2} \\
+	\int e^{-x^2} = \frac{\sqrt \pi}{2} \text{erf}(x) &&& \int xe^{ax}dx = \frac{e^{ax}}{a^2}(ax-1)
+\end{align*}
+
+Integration by parts:
+\[\int_a^bf(x)g(x)dx = [F(x)g(x)]_a^b-\int_a^bF(x)g'(x)dx\]
+
+\section{Sums}
+\[ c^a + c^{a+1} + \dots + c^{b} = \frac{c^{b+1} - c^a}{c-1}, c \neq 1 \]
+\begin{align*}
+	1 + 2 + 3 + \dots + n &= \frac{n(n+1)}{2} \\
+	1^2 + 2^2 + 3^2 + \dots + n^2 &= \frac{n(2n+1)(n+1)}{6} \\
+	1^3 + 2^3 + 3^3 + \dots + n^3 &= \frac{n^2(n+1)^2}{4} \\
+	1^4 + 2^4 + 3^4 + \dots + n^4 &= \frac{n(n+1)(2n+1)(3n^2 + 3n - 1)}{30} \\
+\end{align*}
+
+\section{Series}
+$$e^x = 1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\dots,\,(-\infty<x<\infty)$$
+$$\ln(1+x) = x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\dots,\,(-1<x\leq1)$$
+$$\sqrt{1+x} = 1+\frac{x}{2}-\frac{x^2}{8}+\frac{2x^3}{32}-\frac{5x^4}{128}+\dots,\,(-1\leq x\leq1)$$
+$$\sin x = x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\dots,\,(-\infty<x<\infty)$$
+$$\cos x = 1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\dots,\,(-\infty<x<\infty)$$
+
+\section{Probability theory}
+Let $X$ be a discrete random variable with probability $p_X(x)$ of assuming the value $x$. It will then have an expected value (mean) $\mu=\mathbb{E}(X)=\sum_xxp_X(x)$ and variance $\sigma^2=V(X)=\mathbb{E}(X^2)-(\mathbb{E}(X))^2=\sum_x(x-\mathbb{E}(X))^2p_X(x)$ where $\sigma$ is the standard deviation. If $X$ is instead continuous it will have a probability density function $f_X(x)$ and the sums above will instead be integrals with $p_X(x)$ replaced by $f_X(x)$.
+
+Expectation is linear:
+\[\mathbb{E}(aX+bY) = a\mathbb{E}(X)+b\mathbb{E}(Y)\]
+For independent $X$ and $Y$, \[V(aX+bY) = a^2V(X)+b^2V(Y).\]
+
+\subsection{Discrete distributions}
+
+\subsubsection{Binomial distribution}
+The number of successes in $n$ independent yes/no experiments, each which yields success with probability $p$ is $\textrm{Bin}(n,p),\,n=1,2,\dots,\, 0\leq p\leq1$.
+\[p(k)=\binom{n}{k}p^k(1-p)^{n-k}\]
+\[\mu = np,\,\sigma^2=np(1-p)\]
+$\textrm{Bin}(n,p)$ is approximately $\textrm{Po}(np)$ for small $p$.
+
+\subsubsection{First success distribution}
+The number of trials needed to get the first success in independent yes/no experiments, each which yields success with probability $p$ is $\textrm{Fs}(p),\,0\leq p\leq1$.
+\[p(k)=p(1-p)^{k-1},\,k=1,2,\dots\]
+\[\mu = \frac1p,\,\sigma^2=\frac{1-p}{p^2}\]
+
+\subsubsection{Poisson distribution}
+The number of events occurring in a fixed period of time $t$ if these events occur with a known average rate $\kappa$ and independently of the time since the last event is $\textrm{Po}(\lambda),\,\lambda=t\kappa$.
+\[p(k)=e^{-\lambda}\frac{\lambda^k}{k!}, k=0,1,2,\dots\]
+\[\mu=\lambda,\,\sigma^2=\lambda\]
+
+\subsection{Continuous distributions}
+
+\subsubsection{Uniform distribution}
+If the probability density function is constant between $a$ and $b$ and 0 elsewhere it is $\textrm{U}(a,b),\,a<b$.
+\[f(x) = \left\{
+\begin{array}{cl}
+\frac{1}{b-a} & a<x<b\\
+0 & \textrm{otherwise}
+\end{array}\right.\]
+\[\mu=\frac{a+b}{2},\,\sigma^2=\frac{(b-a)^2}{12}\]
+
+\subsubsection{Exponential distribution}
+The time between events in a Poisson process is $\textrm{Exp}(\lambda),\,\lambda>0$.
+\[f(x) = \left\{
+\begin{array}{cl}
+\lambda e^{-\lambda x} & x\geq0\\
+0 & x<0
+\end{array}\right.\]
+\[\mu=\frac{1}{\lambda},\,\sigma^2=\frac{1}{\lambda^2}\]
+
+\subsubsection{Normal distribution}
+Most real random values with mean $\mu$ and variance $\sigma^2$ are well described by $\mathcal{N}(\mu,\sigma^2),\,\sigma>0$.
+\[ f(x) = \frac{1}{\sqrt{2\pi\sigma^2}}e^{-\frac{(x-\mu)^2}{2\sigma^2}} \]
+If $X_1 \sim \mathcal{N}(\mu_1,\sigma_1^2)$ and $X_2 \sim \mathcal{N}(\mu_2,\sigma_2^2)$ then
+\[ aX_1 + bX_2 + c \sim \mathcal{N}(\mu_1+\mu_2+c,a^2\sigma_1^2+b^2\sigma_2^2) \]
+
+\section{Markov chains}
+A \emph{Markov chain} is a discrete random process with the property that the next state depends only on the current state.
+Let $X_1,X_2,\ldots$ be a sequence of random variables generated by the Markov process.
+Then there is a transition matrix $\mathbf{P} = (p_{ij})$, with $p_{ij} = \Pr(X_n = i | X_{n-1} = j)$,
+and $\mathbf{p}^{(n)} = \mathbf P^n \mathbf p^{(0)}$ is the probability distribution for $X_n$ (i.e., $p^{(n)}_i = \Pr(X_n = i)$),
+where $\mathbf{p}^{(0)}$ is the initial distribution.
+
+% \subsubsection{Stationary distribution}
+$\mathbf{\pi}$ is a stationary distribution if $\mathbf{\pi} = \mathbf{\pi P}$.
+If the Markov chain is \emph{irreducible} (it is possible to get to any state from any state),
+then $\pi_i = \frac{1}{\mathbb{E}(T_i)}$ where $\mathbb{E}(T_i)$  is the expected time between two visits in state $i$.
+$\pi_j/\pi_i$ is the expected number of visits in state $j$ between two visits in state $i$.
+
+For a connected, undirected and non-bipartite graph, where the transition probability is uniform among all neighbors, $\pi_i$ is proportional to node $i$'s degree.
+
+% \subsubsection{Ergodicity}
+A Markov chain is \emph{ergodic} if the asymptotic distribution is independent of the initial distribution.
+A finite Markov chain is ergodic iff it is irreducible and \emph{aperiodic} (i.e., the gcd of cycle lengths is 1).
+$\lim_{k\rightarrow\infty}\mathbf{P}^k = \mathbf{1}\pi$.
+
+% \subsubsection{Absorption}
+A Markov chain is an A-chain if the states can be partitioned into two sets $\mathbf{A}$ and $\mathbf{G}$, such that all states in $\mathbf{A}$ are absorbing ($p_{ii}=1$), and all states in $\mathbf{G}$ leads to an absorbing state in $\mathbf{A}$.
+The probability for absorption in state $i\in\mathbf{A}$, when the initial state is $j$, is $a_{ij} = p_{ij}+\sum_{k\in\mathbf{G}} a_{ik}p_{kj}$.
+The expected time until absorption, when the initial state is $i$, is $t_i = 1+\sum_{k\in\mathbf{G}}p_{ki}t_k$.
+
+\subsection{Combinatorics \& Number Theory}
+\begin{itemize}
+	\item \textbf{Burnside's lemma:} $\text{Classes} = \frac{1}{|G|} \sum_{\pi \in G} I(\pi) = \frac{1}{|G|} \sum_{\pi \in G} k^{C(\pi)}$.
+	\item \textbf{Stirling numbers (2nd kind):} $S(n, k) = S(n-1, k-1) + k S(n-1, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^{k-j} \binom{k}{j} j^n$.
+	\item \textbf{Stirling's approximation:} $n! \approx \sqrt{2\pi n}\left(\frac{n}{e}\right)^n$.
+	\item \textbf{Lucas's theorem:} $\binom{n}{k} \equiv \prod_i \binom{n_i}{k_i} \pmod p$, where $n_i, k_i$ are digits in base $p$.
+	\item \textbf{M\"obius inversion:} $g(n) = \sum_{d \mid n} f(d) \iff f(n) = \sum_{d \mid n} g(d)\mu(n/d)$, $\sum_{d \mid n} \mu(d) = [n=1]$.
+	\item \textbf{Gray code:} $G(n) = n \oplus (n \gg 1)$. Inverse: \verb|int n=0; for(; g; g>>=1) n^=g;|
+\end{itemize}
+
+\subsection{Graphs, Geometry \& Calculus}
+\begin{itemize}
+	\item \textbf{BEST theorem (directed Eulerian cycles):} $\operatorname{ec}(G) = \#\text{SpanningTrees}(G) \cdot \prod_{v \in V} (\deg^+(v) - 1)!$.
+	\item \textbf{Erd\H{o}s--Gallai:} graphic sequence $d_1 \ge \dots \ge d_n \iff \sum_{i=1}^k d_i \le k(k-1) + \sum_{i=k+1}^n \min(d_i, k)\ \forall k$.
+	\item \textbf{Kirchhoff's matrix tree:} Laplacian $L = D - A$; any cofactor $\det L_{11}$ equals the number of spanning trees.
+	\item \textbf{Pick's \& Euler's formulas:} $S = I + \frac{B}{2} - 1$; \quad $V - E + F = 1 + C$.
+	\item \textbf{Tree isomorphism hash:} $h(v) = \prod_i (h(u_i) + r_{\text{depth}(v)})$, where $r_d$ are random constants per depth.
+	\item \textbf{Trigonometry:} $\sin(a \pm b) = \sin a \cos b \pm \cos a \sin b$, \quad $\cos(a \pm b) = \cos a \cos b \mp \sin a \sin b$, \quad $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a \tan b}$.
+	\item \textbf{Simpson's rule \& Newton's method:} $\int_a^b f(x)\,dx \approx \frac{b-a}{6}\left(f(a) + 4f\left(\frac{a+b}{2}\right) + f(b)\right)$; \quad $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$.
+\end{itemize}
+==> content/number-theory/chapter.tex <==
+\chapter{Number theory}
+
+\section{Modular arithmetic}
+	\kactlimport{ModularArithmetic.h}
+	\kactlimport{ModInverse.h}
+	\kactlimport{ModPow.h}
+	\kactlimport{ModLog.h}
+	\kactlimport{ModSum.h}
+	\kactlimport{ModMulLL.h}
+	\kactlimport{ModSqrt.h}
+
+\section{Primality}
+	\kactlimport{FastEratosthenes.h}
+	\kactlimport{MillerRabin.h}
+	\kactlimport{Factor.h}
+
+\section{Divisibility}
+	\kactlimport{euclid.h}
+	% \kactlimport{Euclid.java}
+	\kactlimport{CRT.h}
+
+	\subsection{Bézout's identity}
+	For $a \neq $, $b \neq 0$, then $d=gcd(a,b)$ is the smallest positive integer for which there are integer solutions to
+	$$ax+by=d$$
+	If $(x,y)$ is one solution, then all solutions are given by
+	$$\left(x+\frac{kb}{\gcd(a,b)}, y-\frac{ka}{\gcd(a,b)}\right), \quad k\in\mathbb{Z}$$
+
+	\kactlimport{phiFunction.h}
+
+\section{Fractions}
+	\kactlimport{ContinuedFractions.h}
+	\kactlimport{FracBinarySearch.h}
+
+\section{Pythagorean Triples}
+ The Pythagorean triples are uniquely generated by
+ \[ a=k\cdot (m^{2}-n^{2}),\ \,b=k\cdot (2mn),\ \,c=k\cdot (m^{2}+n^{2}), \]
+ with $m > n > 0$, $k > 0$, $m \bot n$, and either $m$ or $n$ even.
+
+\section{Primes}
+	$p=962592769$ is such that $2^{21} \mid p-1$, which may be useful. For hashing
+	use 970592641 (31-bit number), 31443539979727 (45-bit), 3006703054056749
+	(52-bit). There are 78498 primes less than 1\,000\,000.
+
+	Primitive roots exist modulo any prime power $p^a$, except for $p = 2, a > 2$, and there are $\phi(\phi(p^a))$ many.
+	For $p = 2, a > 2$, the group $\mathbb Z_{2^a}^\times$ is instead isomorphic to $\mathbb Z_2 \times \mathbb Z_{2^{a-2}}$.
+
+\section{Estimates}
+	$\sum_{d|n} d = O(n \log \log n)$.
+
+	The number of divisors of $n$ is at most around 100 for $n < 5e4$, 500 for $n < 1e7$, 2000 for $n < 1e10$, 200\,000 for $n < 1e19$.
+
+\section{Mobius Function}
+\[
+	\mu(n) = \begin{cases} 0 & n \textrm{ is not square free}\\ 1 & n \textrm{ has even number of prime factors}\\ -1 & n \textrm{ has odd number of prime factors}\\\end{cases}
+\]
+  Mobius Inversion:
+  \[ g(n) = \sum_{d|n} f(d) \Leftrightarrow f(n) = \sum_{d|n} \mu(d)g(n/d) \]
+  Other useful formulas/forms:
+
+  $ \sum_{d | n} \mu(d) = [ n = 1] $ (very useful)
+
+  $ g(n) = \sum_{n|d} f(d) \Leftrightarrow f(n) = \sum_{n|d} \mu(d/n)g(d)$
+
+ $ g(n) = \sum_{1 \leq m \leq n} f(\left\lfloor\frac{n}{m}\right \rfloor ) \Leftrightarrow f(n) = \sum_{1\leq m\leq n} \mu(m)g(\left\lfloor\frac{n}{m}\right\rfloor)$
+
+==> content/numerical/chapter.tex <==
+\chapter{Numerical}
+
+\section{Polynomials and recurrences}
+  \kactlimport{Polynomial.h}
+  \kactlimport{PolyRoots.h}
+  \kactlimport{PolyInterpolate.h}
+  \kactlimport{BerlekampMassey.h}
+  \kactlimport{LinearRecurrence.h}
+
+\section{Optimization}
+  \kactlimport{GoldenSectionSearch.h}
+  \kactlimport{HillClimbing.h}
+  \kactlimport{Integrate.h}
+  \kactlimport{IntegrateAdaptive.h}
+  \kactlimport{Simplex.h}
+
+\section{Matrices}
+  \kactlimport{Determinant.h}
+  \kactlimport{IntDeterminant.h}
+  \kactlimport{SolveLinear.h}
+  \kactlimport{SolveLinear2.h}
+  \kactlimport{SolveLinearBinary.h}
+  \kactlimport{MatrixInverse.h}
+  % \kactlimport{MatrixInverse-mod.h}
+  \kactlimport{Tridiagonal.h}
+
+\section{Fourier transforms}
+	\kactlimport{FastFourierTransform.h}
+	\kactlimport{FastFourierTransformMod.h}
+	\kactlimport{NumberTheoreticTransform.h}
+	\kactlimport{FastSubsetTransform.h}
+
+==> content/strings/chapter.tex <==
+\chapter{Strings}
+
+\kactlimport{KMP.h}
+\kactlimport{Zfunc.h}
+\kactlimport{Manacher.h}
+\kactlimport{MinRotation.h}
+\kactlimport{SuffixArray.h}
+\kactlimport{SuffixTree.h}
+\kactlimport{Hashing.h}
+\kactlimport{AhoCorasick.h}
+
+==> content/test-session/chapter.tex <==
+\appendix
+\chapter{Test session}
+
+\section{To test during test session}
+\begin{itemize}
+	\item Keyboard layouts
+	\item bashrc
+	\item vimrc
+	\item template.cpp
+	\item Java
+	\item Python
+	\item Printing
+	\item Sending clarifications
+	\item Documentation
+	\item Submit script
+	\item Whitespace/case insensitivity in output
+	\item Return values from main
+	\item Printing to stderr
+	\item Source code limit
+	\item Is it possible to submit and read from non-source files?
+	\item SIMD support on machine resp. judge
+	\item How long do array accesses take on machine resp. judge?
+	\item How long do small operations take on machine resp. judge?
+	\item Does \texttt{clock()} work?
+	\item All judge errors:
+		\begin{itemize}
+			\item Accepted
+			\item WA
+			\item Presentation Error
+			\item RTE (what results in RTE?)
+			\item TLE
+			\item Memory limit, both stack and heap
+			\item Output limit
+			\item Illegal function
+			\item Compile error
+			\item Compile time limit exceeded
+			\item Compile memory limit exceeded
+			\item Too late
+		\end{itemize}
+	\item Listing all available binaries\\
+		\texttt{echo \$PATH | tr ':' ' ' | xargs ls | grep -v / | sort | uniq | tr '\char`\\n' ' ' > path.txt}
+\end{itemize}
+
+==> content/various/chapter.tex <==
+\chapter{Various}
+
+\section{Intervals}
+	\kactlimport{IntervalContainer.h}
+	\kactlimport{IntervalCover.h}
+	\kactlimport{ConstantIntervals.h}
+
+\section{Misc. algorithms}
+	\kactlimport{TernarySearch.h}
+	\kactlimport{LIS.h}
+	\kactlimport{FastKnapsack.h}
+
+\section{Dynamic programming}
+	\kactlimport{KnuthDP.h}
+	\kactlimport{DivideAndConquerDP.h}
+
+\section{Debugging tricks}
+	\begin{itemize}
+		\item \verb@signal(SIGSEGV, [](int) { _Exit(0); });@ converts segfaults into Wrong Answers.
+			Similarly one can catch SIGABRT (assertion failures) and SIGFPE (zero divisions).
+			\verb@_GLIBCXX_DEBUG@ failures generate SIGABRT (or SIGSEGV on gcc 5.4.0 apparently).
+		\item \verb@feenableexcept(29);@ kills the program on NaNs (\texttt 1), 0-divs (\texttt 4), infinities (\texttt 8) and denormals (\texttt{16}).
+	\end{itemize}
+
+\section{Optimization tricks}
+	\verb@__builtin_ia32_ldmxcsr(40896);@ disables denormals (which make floats 20x slower near their minimum value).
+	\subsection{Bit hacks}
+		\begin{itemize}
+			\item \verb@x & -x@ is the least bit in \texttt{x}.
+			\item \verb@for (int x = m; x; ) { --x &= m; ... }@ loops over all subset masks of \texttt{m} (except \texttt{m} itself).
+			\item \verb@c = x&-x, r = x+c; (((r^x) >> 2)/c) | r@ is the next number after \texttt{x} with the same number of bits set.
+			\item \verb@rep(b,0,K) rep(i,0,(1 << K))@ \\ \verb@  if (i & 1 << b) D[i] += D[i^(1 << b)];@ computes all sums of subsets.
+		\end{itemize}
+	\subsection{Pragmas}
+		\begin{itemize}
+			\item \lstinline{#pragma GCC optimize ("Ofast")} will make GCC auto-vectorize loops and optimizes floating points better.
+			\item \lstinline{#pragma GCC target ("avx2")} can double performance of vectorized code, but causes crashes on old machines.
+			\item \lstinline{#pragma GCC optimize ("trapv")} kills the program on integer overflows (but is really slow).
+		\end{itemize}
+	\kactlimport{FastMod.h}
+	\kactlimport{FastInput.h}
+	\kactlimport{BumpAllocator.h}
+	\kactlimport{SmallPtr.h}
+	\kactlimport{BumpAllocatorSTL.h}
+	% \kactlimport{Unrolling.h}
+	\kactlimport{SIMD.h}
+
+
+=== CUSTOM & MODIFIED FILES ===
+==> content/contest/chapter.tex <==
+\chapter{Contest}
+
+\kactlimport[-l rawcpp]{template.cpp}
+\kactlimport[-l sh]{.bashrc}
+% \kactlimport[-l raw]{.vimrc}
+\kactlimport[-l raw]{hash.sh}
+\kactlimport[-l raw]{troubleshoot.txt}
+
+==> content/contest/hash.sh <==
+# Hashes a file, ignoring all whitespace and comments. Use for
+# verifying that code was correctly typed.
+cpp -dD -P -fpreprocessed | tr -d '[:space:]' | md5 -r | cut -c-6
+==> content/contest/template.cpp <==
+#include <bits/stdc++.h>
+using namespace std;
+
+#define rep(i, a, b) for (int i = a; i < (b); ++i)
+#define all(x) begin(x), end(x)
+#define sz(x) (int)(x).size()
+using ll = long long;
+using ld = long double;
+using pii = pair<int, int>;
+using vi = vector<int>;
+using vll = vector<ll>;
+
+#ifdef DEBUG
+#define show(x) cerr << "L" << __LINE__ << ": " << #x << "=[" << (x) << "]\n"
+#else
+#define show(x) 179
+#endif
+
+constexpr int MOD = 1e9 + 7;
+constexpr ll INF = 1e18;
+mt19937_64 rnd(chrono::steady_clock::now().time_since_epoch().count());
+
+template<class T, class U> bool chkmin(T& a, const U& b) { return b < a ? a = b, 1 : 0; }
+template<class T, class U> bool chkmax(T& a, const U& b) { return a < b ? a = b, 1 : 0; }
+
+void solve() {
+}
+
+int main() {
+	cin.tie(0)->sync_with_stdio(0);
+	int t = 1;
+	// cin >> t;
+	while (t--) solve();
+}
+==> content/contest/troubleshoot.txt <==
+Pre-submit:
+Write a few simple test cases if sample is not enough.
+Are time limits close? If so, generate max cases.
+Is the memory usage fine?
+Could anything overflow?
+Make sure to submit the right file.
+
+Wrong answer:
+Print your solution! Print debug output, as well.
+Are you clearing all data structures between test cases?
+Can your algorithm handle the whole range of input?
+Read the full problem statement again.
+Do you handle all corner cases correctly?
+Have you understood the problem correctly?
+Any uninitialized variables?
+Any overflows?
+Confusing N and M, i and j, etc.?
+Are you sure your algorithm works?
+What special cases have you not thought of?
+Are you sure the STL functions you use work as you think?
+Add some assertions, maybe resubmit.
+Create some testcases to run your algorithm on.
+Go through the algorithm for a simple case.
+Go through this list again.
+Explain your algorithm to a teammate.
+Ask the teammate to look at your code.
+Go for a small walk, e.g. to the toilet.
+Is your output format correct? (including whitespace)
+Rewrite your solution from the start or let a teammate do it.
+
+Runtime error:
+Have you tested all corner cases locally?
+Any uninitialized variables?
+Are you reading or writing outside the range of any vector?
+Any assertions that might fail?
+Any possible division by 0? (mod 0 for example)
+Any possible infinite recursion?
+Invalidated pointers or iterators?
+Are you using too much memory?
+Debug with resubmits (e.g. remapped signals, see Various).
+
+Time limit exceeded:
+Do you have any possible infinite loops?
+What is the complexity of your algorithm?
+Are you copying a lot of unnecessary data? (References)
+How big is the input and output? (consider scanf)
+Avoid vector, map. (use arrays/unordered_map)
+What do your teammates think about your algorithm?
+
+Memory limit exceeded:
+What is the max amount of memory your algorithm should need?
+Are you clearing all data structures between test cases?
+
+==> content/data-structures/LazySegmentTree.h <==
+/**
+ * Author: Nikolay Kharovskiy
+ * Description: Recursive segment tree on 4*N with lazy propagation (range add, range max).
+ * Time: O(\log N)
+ */
+#pragma once
+
+struct SegTree {
+	struct Node { ll mx = -INF; };
+	int n;
+	vll lz;
+	vector<Node> t;
+	SegTree(int n) : n(n), lz(4 * n), t(4 * n) {}
+	Node merge(Node a, Node b) { return {max(a.mx, b.mx)}; }
+	void apply(int v, ll x) { t[v].mx += x; lz[v] += x; }
+	void push(int v) {
+		if (!lz[v]) return;
+		apply(v * 2 + 1, lz[v]);
+		apply(v * 2 + 2, lz[v]);
+		lz[v] = 0;
+	}
+	void build(int v, int l, int r, const vll& a) {
+		if (l + 1 == r) { t[v] = {a[l]}; return; }
+		int m = (l + r) / 2;
+		build(v * 2 + 1, l, m, a);
+		build(v * 2 + 2, m, r, a);
+		t[v] = merge(t[v * 2 + 1], t[v * 2 + 2]);
+	}
+	void upd(int v, int l, int r, int ql, int qr, ll x) {
+		if (l >= qr || r <= ql) return;
+		if (ql <= l && r <= qr) { apply(v, x); return; }
+		push(v);
+		int m = (l + r) / 2;
+		upd(v * 2 + 1, l, m, ql, qr, x);
+		upd(v * 2 + 2, m, r, ql, qr, x);
+		t[v] = merge(t[v * 2 + 1], t[v * 2 + 2]);
+	}
+	Node qry(int v, int l, int r, int ql, int qr) {
+		if (l >= qr || r <= ql) return Node();
+		if (ql <= l && r <= qr) return t[v];
+		push(v);
+		int m = (l + r) / 2;
+		return merge(qry(v * 2 + 1, l, m, ql, qr), qry(v * 2 + 2, m, r, ql, qr));
+	}
+};
+==> content/data-structures/Treap.h <==
+/**
+ * Author: Nikolay Kharovskiy
+ * Description: Implicit treap supporting range reverse, sum and min on [l, r).
+ * Time: O(\log N)
+ */
+#pragma once
+
+struct Node {
+	ll val, sum, mn;
+	uint64_t prio;
+	int sz = 1, rev = 0;
+	Node *l = 0, *r = 0;
+	Node(ll v) : val(v), sum(v), mn(v), prio(rnd()) {}
+};
+int getsz(Node* t) { return t ? t->sz : 0; }
+void pull(Node* t) {
+	if (!t) return;
+	t->sz = 1 + getsz(t->l) + getsz(t->r);
+	t->sum = t->val + (t->l ? t->l->sum : 0) + (t->r ? t->r->sum : 0);
+	t->mn = min({t->val, t->l ? t->l->mn : INF, t->r ? t->r->mn : INF});
+}
+void push(Node* t) {
+	if (!t || !t->rev) return;
+	t->rev = 0;
+	swap(t->l, t->r);
+	if (t->l) t->l->rev ^= 1;
+	if (t->r) t->r->rev ^= 1;
+}
+pair<Node*, Node*> split(Node* t, int k) {
+	if (!t) return {0, 0};
+	push(t);
+	if (getsz(t->l) >= k) {
+		auto [a, b] = split(t->l, k);
+		t->l = b; pull(t);
+		return {a, t};
+	} else {
+		auto [a, b] = split(t->r, k - getsz(t->l) - 1);
+		t->r = a; pull(t);
+		return {t, b};
+	}
+}
+Node* merge(Node* a, Node* b) {
+	if (!a || !b) return a ? a : b;
+	if (a->prio < b->prio) {
+		push(a); a->r = merge(a->r, b); pull(a); return a;
+	} else {
+		push(b); b->l = merge(a, b->l); pull(b); return b;
+	}
+}
+// Reverse [l, r): auto [a, b] = split(t, l); auto [c, d] = split(b, r - l);
+// c->rev ^= 1; t = merge(a, merge(c, d));
+==> content/data-structures/LiChao.h <==
+/**
+ * Author: Nikolay Kharovskiy
+ * Description: Dynamic Li Chao tree for min(k*x + b) on [L, R).
+ * Time: O(\log(R - L))
+ */
+#pragma once
+
+struct LiChao {
+	struct Line {
+		ll k = 0, b = INF;
+		ll eval(ll x) const { return k * x + b; }
+	};
+	struct Node { Line ln; int l = -1, r = -1; };
+	ll L, R;
+	vector<Node> t;
+	LiChao(ll L, ll R) : L(L), R(R), t(1) {}
+	int add_node() { t.emplace_back(); return sz(t) - 1; }
+	void add(int v, ll l, ll r, Line nw) {
+		ll m = l + (r - l) / 2;
+		if (nw.eval(m) < t[v].ln.eval(m)) swap(nw, t[v].ln);
+		if (r - l == 1) return;
+		if (nw.k > t[v].ln.k) {
+			if (t[v].l == -1) t[v].l = add_node();
+			add(t[v].l, l, m, nw);
+		} else {
+			if (t[v].r == -1) t[v].r = add_node();
+			add(t[v].r, m, r, nw);
+		}
+	}
+	ll query(int v, ll l, ll r, ll x) {
+		if (v == -1) return INF;
+		ll res = t[v].ln.eval(x);
+		if (r - l == 1) return res;
+		ll m = l + (r - l) / 2;
+		return min(res, x < m ? query(t[v].l, l, m, x) : query(t[v].r, m, r, x));
+	}
+	void add(ll k, ll b) { add(0, L, R, {k, b}); }
+	ll query(ll x) { return query(0, L, R, x); }
+};
+==> content/graph/Dijkstra.h <==
+/**
+ * Author: Nikolay Kharovskiy
+ * Description: Shortest paths from s in graph with non-negative weights.
+ * Time: O(E \log V)
+ */
+#pragma once
+
+vll dijkstra(int s, const vector<vector<pair<int, ll>>>& g) {
+	vll d(sz(g), INF);
+	priority_queue<pair<ll, int>, vector<pair<ll, int>>, greater<>> pq;
+	pq.push({d[s] = 0, s});
+	while (!pq.empty()) {
+		auto [dv, v] = pq.top(); pq.pop();
+		if (dv != d[v]) continue;
+		for (auto [to, w] : g[v])
+			if (chkmin(d[to], dv + w)) pq.push({d[to], to});
+	}
+	return d;
+}
+==> content/graph/Dinic.h <==
+/**
+ * Author: KACTL + Nikolay Kharovskiy
+ * Description: Dinic max-flow. For lower bounds [l, r] on edge u->v: addEdge(S',v,l),
+ * addEdge(u,T',l), addEdge(u,v,r-l), addEdge(T,S,INF), push flow from S' to T'.
+ * Time: O(V^2 E), O(E \sqrt{V}) on unit networks.
+ */
+#pragma once
+
+struct Dinic {
+	struct Edge { int to, rev; ll c, oc; };
+	vi lvl, ptr, q;
+	vector<vector<Edge>> adj;
+	Dinic(int n) : lvl(n), ptr(n), q(n), adj(n) {}
+	void addEdge(int a, int b, ll c, ll rcap = 0) {
+		adj[a].push_back({b, sz(adj[b]), c, c});
+		adj[b].push_back({a, sz(adj[a]) - 1, rcap, rcap});
+	}
+	ll dfs(int v, int t, ll f) {
+		if (v == t || !f) return f;
+		for (int& i = ptr[v]; i < sz(adj[v]); i++) {
+			Edge& e = adj[v][i];
+			if (lvl[e.to] == lvl[v] + 1)
+				if (ll p = dfs(e.to, t, min(f, e.c))) {
+					e.c -= p, adj[e.to][e.rev].c += p;
+					return p;
+				}
+		}
+		return 0;
+	}
+	ll calc(int s, int t) {
+		ll flow = 0; q[0] = s;
+		rep(L, 0, 31) do {
+			lvl = ptr = vi(sz(q));
+			int qi = 0, qe = lvl[s] = 1;
+			while (qi < qe && !lvl[t]) {
+				int v = q[qi++];
+				for (Edge e : adj[v])
+					if (!lvl[e.to] && e.c >> (30 - L))
+						q[qe++] = e.to, lvl[e.to] = lvl[v] + 1;
+			}
+			while (ll p = dfs(s, t, LLONG_MAX)) flow += p;
+		} while (lvl[t]);
+		return flow;
+	}
+};
+==> content/graph/HLD.h <==
+/**
+ * Author: Benjamin Qi, Oleksandr Kulkov, chilli
+ * Date: 2020-01-12
+ * License: CC0
+ * Source: https://codeforces.com/blog/entry/53170, https://github.com/bqi343/USACO/blob/master/Implementations/content/graphs%20(12)/Trees%20(10)/HLD%20(10.3).h
+ * Description: Decomposes a tree into vertex disjoint heavy paths and light
+ * edges such that the path from any leaf to the root contains at most log(n)
+ * light edges. Code does additive modifications and max queries, but can
+ * support commutative segtree modifications/queries on paths and subtrees.
+ * Takes as input the full adjacency list. VALS\_EDGES being true means that
+ * values are stored in the edges, as opposed to the nodes. All values
+ * initialized to the segtree default. Root must be 0.
+ * Time: O((\log N)^2)
+ * Status: stress-tested against old HLD
+ */
+#pragma once
+
+#include "../data-structures/LazySegmentTree.h"
+
+template <bool VALS_EDGES> struct HLD {
+	int N, tim = 0;
+	vector<vi> adj;
+	vi par, siz, rt, pos;
+	SegTree tree;
+	HLD(vector<vi> adj_)
+		: N(sz(adj_)), adj(adj_), par(N, -1), siz(N, 1),
+		  rt(N), pos(N), tree(N) { dfsSz(0); dfsHld(0); }
+	void dfsSz(int v) {
+		for (int& u : adj[v]) {
+			adj[u].erase(find(all(adj[u]), v));
+			par[u] = v;
+			dfsSz(u);
+			siz[v] += siz[u];
+			if (siz[u] > siz[adj[v][0]]) swap(u, adj[v][0]);
+		}
+	}
+	void dfsHld(int v) {
+		pos[v] = tim++;
+		for (int u : adj[v]) {
+			rt[u] = (u == adj[v][0] ? rt[v] : u);
+			dfsHld(u);
+		}
+	}
+	template <class B> void process(int u, int v, B op) {
+		for (;; v = par[rt[v]]) {
+			if (pos[u] > pos[v]) swap(u, v);
+			if (rt[u] == rt[v]) break;
+			op(pos[rt[v]], pos[v] + 1);
+		}
+		op(pos[u] + VALS_EDGES, pos[v] + 1);
+	}
+	void modifyPath(int u, int v, ll val) {
+		process(u, v, [&](int l, int r) { tree.upd(0, 0, N, l, r, val); });
+	}
+	ll queryPath(int u, int v) {
+		ll res = -INF;
+		process(u, v, [&](int l, int r) { chkmax(res, tree.qry(0, 0, N, l, r).mx); });
+		return res;
+	}
+	ll querySubtree(int v) {
+		return tree.qry(0, 0, N, pos[v] + VALS_EDGES, pos[v] + siz[v]).mx;
+	}
+};

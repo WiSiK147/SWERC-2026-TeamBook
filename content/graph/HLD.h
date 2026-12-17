@@ -23,8 +23,11 @@ template <bool VALS_EDGES> struct HLD {
 	vi par, siz, rt, pos;
 	SegTree tree;
 	HLD(vector<vi> adj_)
-		: N(sz(adj_)), adj(adj_), par(N, -1), siz(N, 1),
-		  rt(N), pos(N), tree(N) { dfsSz(0); dfsHld(0); }
+    		: N(sz(adj_)), adj(adj_), par(N, -1), siz(N, 1),
+      		rt(N), pos(N), tree(N) {
+    	tree.build(0, 0, N, vll(N, 0));
+    	dfsSz(0); dfsHld(0);
+	}
 	void dfsSz(int v) {
 		for (int& u : adj[v]) {
 			adj[u].erase(find(all(adj[u]), v));

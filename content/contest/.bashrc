@@ -1,3 +1,3 @@
-alias c='g++ -Wall -Wconversion -Wfatal-errors -g -std=c++17 \
-	-fsanitize=undefined,address'
-xmodmap -e 'clear lock' -e 'keycode 66=less greater' #caps = <>
+alias d='g++ -std=c++20 -O2 -Wall -Wextra -Wconversion -Wfatal-errors -g -DDEBUG -D_GLIBCXX_DEBUG -fsanitize=undefined,address'
+alias r='g++ -std=c++20 -O2 -Wall'
+alias mk='for x in {A..O}; do mkdir -p $x && cp template.cpp $x/main.cpp && touch $x/in.txt; done'
